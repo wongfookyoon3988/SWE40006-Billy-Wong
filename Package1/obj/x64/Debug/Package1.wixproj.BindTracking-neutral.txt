@@ -1,0 +1,6 @@
+BuiltPdbOutput	C:\SWE40006-Billy-Wong\Package1\obj\x64\Debug\Desktop1.wixpdb
+BuiltTargetOutput	C:\SWE40006-Billy-Wong\Package1\obj\x64\Debug\Desktop1.msi
+Input	C:\SWE40006-Billy-Wong\ClassLibrary1\bin\Debug\net9.0\ClassLibrary1.dll
+Input	C:\SWE40006-Billy-Wong\ClassLibrary2\bin\Debug\net9.0\ClassLibrary2.dll
+Input	C:\SWE40006-Billy-Wong\WindowsFormsApp1\bin\Debug\net9.0-windows\WindowsFormsApp1.exe
+Intermediate	C:\SWE40006-Billy-Wong\Package1\obj\x64\Debug\#cab1.cab

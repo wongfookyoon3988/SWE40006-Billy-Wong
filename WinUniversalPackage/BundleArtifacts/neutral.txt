@@ -1,0 +1,2 @@
+MainPackage=C:\SWE40006-Billy-Wong\WinUniversalPackage\bin\AnyCPU\Debug\WinUniversalPackage_1.0.0.0_AnyCPU_Debug.appx
+SymbolPackage=C:\SWE40006-Billy-Wong\WinUniversalPackage\obj\Debug\Symbols\WinUniversalPackage_1.0.0.0_AnyCPU_Debug.appxsym

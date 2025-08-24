@@ -1,0 +1,53 @@
+﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+	<Package
+		Id="xx"
+		Name="Desktop1"
+		Manufacturer="Billy Wong"
+		Version="1.0.0.0"
+		Language="1033"
+		UpgradeCode="13AF19CC-9279-4CA4-A79B-9A09F82E2F26"
+        InstallerVersion="200" 
+		Compressed="yes" 
+		Scope="perMachine">
+
+	  <MajorUpgrade
+		DowngradeErrorMessage="A newer version of [Name] is already installed." />
+	  <MediaTemplate EmbedCab="yes" />
+	  
+	  <Feature Id="ProductFeature" Title="DesktopApp" Level="1">
+		  <ComponentGroupRef Id="ProductComponents" />
+	  </Feature>
+	</Package>
+	
+	<Fragment>
+		<DirectoryRef Id="ProgramFiles64Folder">
+				<Directory Id="INSTALLFOLDER" Name="MyApplication Installer Directory" />
+		</DirectoryRef>
+	</Fragment>
+	
+	<Fragment>
+		<ComponentGroup Id="ProductComponents" Directory="INSTALLFOLDER">
+			<Component Id="ClassLibrary1.dll" Guid="45A06849-C407-4297-9B44-B1478B03306E">
+				<File
+					Id="ClassLibrary1.dll"
+					Name="ClassLibrary1.dll"
+					Source="$(var.ClassLibrary1.TargetDir)ClassLibrary1.dll">
+				</File>
+			</Component>
+			<Component Id="ClassLibrary2.dll" Guid="5FBD913D-497D-43DC-BF5E-C9F606ACC24C">
+				<File
+					Id="ClassLibrary2.dll"
+					Name="ClassLibrary2.dll"
+					Source="$(var.ClassLibrary2.TargetDir)ClassLibrary2.dll">
+				</File>
+			</Component>
+			<Component Id ="WindowsFormsApp1.exe" Guid="31CBC729-8476-45CA-A0C6-DFF019888A01">
+				<File
+					Id="WindowsFormsApp1.exe"
+					Name="WindowsFormsApp1.exe"
+					Source="$(var.WindowsFormsApp1.TargetDir)WindowsFormsApp1.exe">
+				</File>
+			</Component>
+		</ComponentGroup>
+	</Fragment>
+</Wix>

@@ -1,0 +1,28 @@
+﻿<Project Sdk="WixToolset.Sdk/6.0.1">
+  <PropertyGroup>
+    <!-- Output MSI name -->
+    <OutputName>Desktop1</OutputName>
+    <!-- Output folder -->
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Your WiX source file(s) -->
+    <WixSource Include="Product.wxs" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Reference your WinForms project -->
+    <ProjectReference Include="..\ClassLibrary1\ClassLibrary1.csproj">
+      <Private>True</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\ClassLibrary2\ClassLibrary2.csproj">
+      <Private>True</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\WindowsFormsApp1\WindowsFormsApp1.csproj">
+      <Private>True</Private>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Pass constants into WiX so $(var.WindowsFormsApp1.TargetDir) works -->
+    <DefineConstants Include="WindowsFormsApp1.TargetDir=$(TargetDir)" />
+  </ItemGroup>
+</Project>

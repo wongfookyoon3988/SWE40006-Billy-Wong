@@ -1,0 +1,6 @@
+C:\SWE40006-Billy-Wong\Package1\bin\Debug\Desktop1.msi
+C:\SWE40006-Billy-Wong\Package1\bin\Debug\Desktop1.wixpdb
+C:\SWE40006-Billy-Wong\Package1\obj\x64\Debug\Package1.wixproj.CoreCompileInputs.cache
+C:\SWE40006-Billy-Wong\Package1\obj\x64\Debug\Desktop1.msi
+C:\SWE40006-Billy-Wong\Package1\obj\x64\Debug\Desktop1.wixpdb
+C:\SWE40006-Billy-Wong\Package1\obj\x64\Debug\Package1.wixproj.BindTracking-neutral.txt

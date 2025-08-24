@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Machine>PE4D</Machine>
+    <WindowsUser>bb</WindowsUser>
+    <TargetPlatformIdentifier>UAP</TargetPlatformIdentifier>
+    <TargetOsVersion>10.0</TargetOsVersion>
+    <TargetOsDescription>Windows 10.0</TargetOsDescription>
+    <SolutionConfiguration>Debug|AnyCPU</SolutionConfiguration>
+    <PackageArchitecture>neutral</PackageArchitecture>
+    <PackageIdentityName>e5030a5c-a4ad-4a95-831c-4030e573d7e6</PackageIdentityName>
+    <PackageIdentityPublisher>CN=&quot; Billy Wong&quot;</PackageIdentityPublisher>
+    <IntermediateOutputPath>C:\SWE40006-Billy-Wong\WinUniversalPackage\obj\Debug\</IntermediateOutputPath>
+    <RemoteDeploymentType></RemoteDeploymentType>
+    <PackageRegistrationPath></PackageRegistrationPath>
+    <RemoveNonLayoutFiles>true</RemoveNonLayoutFiles>
+    <DeployOptionalPackages>false</DeployOptionalPackages>
+    <WindowsSdkPath></WindowsSdkPath>
+    <LayoutDir>C:\SWE40006-Billy-Wong\WinUniversalPackage\bin\AnyCPU\Debug\AppX</LayoutDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppXManifest Include="C:\SWE40006-Billy-Wong\WinUniversalPackage\bin\AnyCPU\Debug\AppxManifest.xml">
+      <PackagePath>AppxManifest.xml</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppXManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WinUniversalPackage\Images\SplashScreen.scale-200.png">
+      <PackagePath>Images\SplashScreen.scale-200.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WinUniversalPackage\Images\LockScreenLogo.scale-200.png">
+      <PackagePath>Images\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WinUniversalPackage\Images\Square150x150Logo.scale-200.png">
+      <PackagePath>Images\Square150x150Logo.scale-200.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WinUniversalPackage\Images\Square44x44Logo.scale-200.png">
+      <PackagePath>Images\Square44x44Logo.scale-200.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WinUniversalPackage\Images\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>Images\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WinUniversalPackage\Images\StoreLogo.png">
+      <PackagePath>Images\StoreLogo.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WinUniversalPackage\Images\Wide310x150Logo.scale-200.png">
+      <PackagePath>Images\Wide310x150Logo.scale-200.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WinUniversalPackage\bin\AnyCPU\Debug\resources.pri">
+      <PackagePath>resources.pri</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\ClassLibrary1\bin\Debug\net9.0\ClassLibrary1.dll">
+      <PackagePath>WindowsFormsApp1\ClassLibrary1.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\ClassLibrary2\bin\Debug\net9.0\ClassLibrary2.dll">
+      <PackagePath>WindowsFormsApp1\ClassLibrary2.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WindowsFormsApp1\bin\Debug\net9.0-windows\WindowsFormsApp1.deps.json">
+      <PackagePath>WindowsFormsApp1\WindowsFormsApp1.deps.json</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WindowsFormsApp1\obj\Debug\net9.0-windows\apphost.exe">
+      <PackagePath>WindowsFormsApp1\WindowsFormsApp1.exe</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WindowsFormsApp1\bin\Debug\net9.0-windows\WindowsFormsApp1.runtimeconfig.json">
+      <PackagePath>WindowsFormsApp1\WindowsFormsApp1.runtimeconfig.json</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WindowsFormsApp1\bin\Debug\net9.0-windows\WindowsFormsApp1.dll">
+      <PackagePath>WindowsFormsApp1\WindowsFormsApp1.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\SWE40006-Billy-Wong\WindowsFormsApp1\bin\Debug\net9.0-windows\WindowsFormsApp1.dll.config">
+      <PackagePath>WindowsFormsApp1\WindowsFormsApp1.dll.config</PackagePath>
+    </AppxPackagedFile>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+</Project>

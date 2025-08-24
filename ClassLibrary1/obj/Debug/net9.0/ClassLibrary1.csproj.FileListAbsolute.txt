@@ -1,0 +1,11 @@
+C:\SWE40006-Billy-Wong\ClassLibrary1\bin\Debug\net9.0\ClassLibrary1.deps.json
+C:\SWE40006-Billy-Wong\ClassLibrary1\bin\Debug\net9.0\ClassLibrary1.dll
+C:\SWE40006-Billy-Wong\ClassLibrary1\bin\Debug\net9.0\ClassLibrary1.pdb
+C:\SWE40006-Billy-Wong\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.GeneratedMSBuildEditorConfig.editorconfig
+C:\SWE40006-Billy-Wong\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.AssemblyInfoInputs.cache
+C:\SWE40006-Billy-Wong\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.AssemblyInfo.cs
+C:\SWE40006-Billy-Wong\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.csproj.CoreCompileInputs.cache
+C:\SWE40006-Billy-Wong\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.dll
+C:\SWE40006-Billy-Wong\ClassLibrary1\obj\Debug\net9.0\refint\ClassLibrary1.dll
+C:\SWE40006-Billy-Wong\ClassLibrary1\obj\Debug\net9.0\ClassLibrary1.pdb
+C:\SWE40006-Billy-Wong\ClassLibrary1\obj\Debug\net9.0\ref\ClassLibrary1.dll

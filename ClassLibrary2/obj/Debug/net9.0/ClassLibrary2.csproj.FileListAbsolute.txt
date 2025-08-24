@@ -1,0 +1,15 @@
+C:\SWE40006-Billy-Wong\ClassLibrary2\bin\Debug\net9.0\ClassLibrary2.deps.json
+C:\SWE40006-Billy-Wong\ClassLibrary2\bin\Debug\net9.0\ClassLibrary2.dll
+C:\SWE40006-Billy-Wong\ClassLibrary2\bin\Debug\net9.0\ClassLibrary2.pdb
+C:\SWE40006-Billy-Wong\ClassLibrary2\bin\Debug\net9.0\ClassLibrary1.dll
+C:\SWE40006-Billy-Wong\ClassLibrary2\bin\Debug\net9.0\ClassLibrary1.pdb
+C:\SWE40006-Billy-Wong\ClassLibrary2\obj\Debug\net9.0\ClassLibrary2.csproj.AssemblyReference.cache
+C:\SWE40006-Billy-Wong\ClassLibrary2\obj\Debug\net9.0\ClassLibrary2.GeneratedMSBuildEditorConfig.editorconfig
+C:\SWE40006-Billy-Wong\ClassLibrary2\obj\Debug\net9.0\ClassLibrary2.AssemblyInfoInputs.cache
+C:\SWE40006-Billy-Wong\ClassLibrary2\obj\Debug\net9.0\ClassLibrary2.AssemblyInfo.cs
+C:\SWE40006-Billy-Wong\ClassLibrary2\obj\Debug\net9.0\ClassLibrary2.csproj.CoreCompileInputs.cache
+C:\SWE40006-Billy-Wong\ClassLibrary2\obj\Debug\net9.0\ClassLib.E736BE99.Up2Date
+C:\SWE40006-Billy-Wong\ClassLibrary2\obj\Debug\net9.0\ClassLibrary2.dll
+C:\SWE40006-Billy-Wong\ClassLibrary2\obj\Debug\net9.0\refint\ClassLibrary2.dll
+C:\SWE40006-Billy-Wong\ClassLibrary2\obj\Debug\net9.0\ClassLibrary2.pdb
+C:\SWE40006-Billy-Wong\ClassLibrary2\obj\Debug\net9.0\ref\ClassLibrary2.dll
